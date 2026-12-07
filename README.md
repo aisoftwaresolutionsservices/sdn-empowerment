@@ -1,0 +1,9 @@
+# SDN Women Empowerment portal
+
+Sankara Digital Network e-PIN registration portal. Powered by AHLIY IMAM Software Solutions.
+
+| File | Purpose |
+|---|---|
+| index.html | Card check (DSN + PIN), registration form, slip (print + WhatsApp) |
+| admin.html | Staff page: card summary, find/block cards, analysis, reports |
+| config.js | The only file to edit: PORTAL ('W') and API_URL (the server /exec link) |
